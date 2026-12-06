@@ -10,9 +10,6 @@ defaults:
     values:
       layout: "default"
 
-url: "https://github.io"
-baseurl: "/gearbox"
-
 permalink: pretty
 
 markdown: kramdown
