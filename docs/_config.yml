@@ -1,8 +1,52 @@
-title: Just the Docs Template
-description: A starter template for a Jeykll site using the Just the Docs theme!
+title: Glenl's pages
+description: Just getting started
+
 theme: just-the-docs
 
-url: https://just-the-docs.github.io
+defaults:
+  - scope:
+      path: "docs"
+      type: "pages"
+    values:
+      layout: "default"
 
-aux_links:
-  Template Repository: https://github.com/just-the-docs/just-the-docs-template
+url: "https://glenl.github.io/gearbox"
+
+permalink: pretty
+
+markdown: kramdown
+
+highlighter: rouge
+kramdown:
+  math_engine: mathjax
+  syntax_highlighter: rouge
+  syntax_highlighter_opts:
+    block:
+      line_numbers: false
+
+exclude:
+  - vendor
+  - .sass-cache/
+  - .jekyll-cache/
+  - gemfiles/
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+
+nav_enabled: true
+nav_sort: case_sensitive
+
+back_to_top: true
+back_to_top_text: "Back to top"
+
+footer_content: 'test footer'
+
+color_scheme: "dark"
+
+compress_html:
+  clippings: all
+  comments: all
+  endings: all
+  startings: []
+  blanklines: false
+  profile: false

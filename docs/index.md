@@ -2,6 +2,7 @@
 title: Home
 layout: default
 nav_order: 1
+math: mathjax
 ---
 
 # Gearbox Geometry Nodes
@@ -11,11 +12,11 @@ objects.
 
 ## Overview
 
-A math ($a^2 + b^2 = c^2$) test.
+A math ($$a^2 + b^2 = c^2$$) test.
 
-``` math
+$$
 D_{pitch} = m \times z
-```
+$$
 
 ## Quick Links
 
