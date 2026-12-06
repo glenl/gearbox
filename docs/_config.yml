@@ -1,6 +1,8 @@
 title: Glenl's pages
 description: Just getting started
 
+source: docs
+
 theme: just-the-docs
 
 defaults:
