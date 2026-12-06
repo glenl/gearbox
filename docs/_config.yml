@@ -10,7 +10,8 @@ defaults:
     values:
       layout: "default"
 
-url: "https://glenl.github.io/gearbox"
+url: "https://glenl.github.io"
+baseurl: "/gearbox"
 
 permalink: pretty
 
