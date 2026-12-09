@@ -7,8 +7,8 @@ gem "base64"
 gem "bigdecimal"
 gem "kramdown-parser-gfm"
 
-# gem "just-the-docs", "0.12.0" # pinned to the current release
-gem "just-the-docs"        # always download the latest release
+gem "just-the-docs", "0.12.0" # pinned to the current release
+# gem "just-the-docs"        # always download the latest release
 
 gem 'liquid', "~> 4.0"
 # gem 'github-pages', "~> 28",  group: :jekyll_plugins

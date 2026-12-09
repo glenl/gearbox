@@ -1,5 +1,5 @@
-title: Glenl's pages
-description: Just getting started
+title: Gearbox
+description: Gearbox geometry nodes for the world
 
 theme: just-the-docs
 
@@ -37,8 +37,6 @@ nav_sort: case_sensitive
 back_to_top: true
 back_to_top_text: "Back to top"
 
-footer_content: 'test footer'
-
 color_scheme: "dark"
 
 compress_html:
@@ -48,3 +46,14 @@ compress_html:
   startings: []
   blanklines: false
   profile: false
+
+callouts:
+  warning:
+    title: Warning
+    color: red
+  note:
+    title: Note
+    color: green
+  important:
+    title: Important
+    color: blue

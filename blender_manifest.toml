@@ -1,0 +1,33 @@
+schema_version = "2.1.0"
+
+id = "g60_gearbox_nodes"
+version = "2.1.0"
+name = "Gearbox"
+tagline = "Geometry node groups for creating gears"
+maintainer = "Glen Larsen (g60)"
+type = "asset-library"
+
+website = "https://glenl.github.io/gearbox"
+support = "https://github.com/glenl/gearbox"
+
+blender_version_min = "5.3.0"
+
+tags = [ "Geometry Nodes" ]
+
+license = [ "SPDX:CC0-1.0" ]
+
+copyright = [ "2026 Glen Larsen" ]
+
+[build]
+paths_exclude_pattern = [
+  ".git",
+  ".github",
+  "Makefile",
+  ".gitignore",
+  "*.zip",
+  "docs/",
+  "README.md",
+]
+
+[asset_library]
+remote_url = "https://github.com/glenl/gearbox"
